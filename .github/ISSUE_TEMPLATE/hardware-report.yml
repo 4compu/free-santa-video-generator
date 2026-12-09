@@ -1,0 +1,49 @@
+name: Hardware report / bug
+description: Tell us what you ran it on, whether it worked, and how long it took
+labels: [hardware-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project has only been tested on one RTX 3090 (see TESTING.md). Your report is how we learn about other GPUs.
+        **Never paste tokens, passwords or personal paths.**
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and VRAM
+      placeholder: "RTX 4070 Ti Super, 16 GB"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: OS, ComfyUI version and driver
+      placeholder: "Ubuntu 24.04, ComfyUI v0.47.3, driver 580"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - It worked
+        - It ran out of memory
+        - It failed with another error
+        - It worked but the result is bad
+    validations:
+      required: true
+  - type: input
+    id: timing
+    attributes:
+      label: Language, clip length and total time
+      placeholder: "French, 6 s of video, 14 min"
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Error text from the ComfyUI console, what you changed (resolution, quantization, seed), or how the voice and video sounded and looked.
+  - type: input
+    id: setup
+    attributes:
+      label: Did scripts/setup.py work for you?
+      placeholder: "yes / no / not used"

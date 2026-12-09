@@ -1,0 +1,335 @@
+{
+ "1": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Ho ho ho! Merry Christmas, Emma! I have heard that you were very kind this year, and I am so proud of you."
+  },
+  "_meta": {
+   "title": "1 \u00b7 What Santa says"
+  }
+ },
+ "2": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "A warm, deep, elderly man with a jolly, grandfatherly voice, speaking slowly and kindly"
+  },
+  "_meta": {
+   "title": "2 \u00b7 Santa's voice (describe it)"
+  }
+ },
+ "3": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Photorealistic portrait of Santa Claus, an elderly man with a full white beard, round glasses and a red velvet hat with white fur trim, warm smile, looking straight at the camera, cozy log cabin interior with a Christmas tree, soft warm window light, head and shoulders, vertical 3:4 photo"
+  },
+  "_meta": {
+   "title": "3 \u00b7 Santa's look (describe the image)"
+  }
+ },
+ "10": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "FLUX.3 Klein (INT8)"
+  }
+ },
+ "11": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+   "type": "flux3",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Text encoder (Qwen3-VL 4B)"
+  }
+ },
+ "12": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "flux2-vae.safetensors"
+  },
+  "_meta": {
+   "title": "VAE"
+  }
+ },
+ "13": {
+  "class_type": "ModelSamplingFlux",
+  "inputs": {
+   "max_shift": 2.77259,
+   "base_shift": 2.77259,
+   "width": 768,
+   "height": 1024,
+   "model": [
+    "10",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Sampling shift"
+  }
+ },
+ "14": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "11",
+    0
+   ],
+   "text": [
+    "3",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Image prompt"
+  }
+ },
+ "15": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "",
+   "clip": [
+    "11",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Negative (empty)"
+  }
+ },
+ "16": {
+  "class_type": "EmptyFlux2LatentImage",
+  "inputs": {
+   "width": 768,
+   "height": 1024,
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "Image size"
+  }
+ },
+ "17": {
+  "class_type": "KSampler",
+  "inputs": {
+   "seed": 42,
+   "steps": 16,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "model": [
+    "13",
+    0
+   ],
+   "positive": [
+    "14",
+    0
+   ],
+   "negative": [
+    "15",
+    0
+   ],
+   "latent_image": [
+    "16",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Sampler"
+  }
+ },
+ "18": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "17",
+    0
+   ],
+   "vae": [
+    "12",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Decode"
+  }
+ },
+ "19": {
+  "class_type": "PreviewImage",
+  "inputs": {
+   "images": [
+    "18",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Santa portrait"
+  }
+ },
+ "30": {
+  "class_type": "VoxCPM_TTS",
+  "inputs": {
+   "model_name": "VoxCPM2",
+   "lora_name": "None",
+   "cfg": 2.0,
+   "steps": 10,
+   "normalize_text": false,
+   "seed": 42,
+   "force_offload": true,
+   "device": "cuda",
+   "dtype": "auto",
+   "text": [
+    "1",
+    0
+   ],
+   "voice_design": [
+    "2",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Santa voice (VoxCPM2)"
+  }
+ },
+ "31": {
+  "class_type": "PreviewAudio",
+  "inputs": {
+   "audio": [
+    "30",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Listen to Santa"
+  }
+ },
+ "40": {
+  "class_type": "LongCatAvatarModelLoader",
+  "inputs": {
+   "unet_name": "longcat-video-avatar/longcat_video_avatar_1.6_w6a8.safetensors"
+  },
+  "_meta": {
+   "title": "LongCat Avatar 1.6 (W6A8)"
+  }
+ },
+ "41": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "umt5_xxl_int8_convrot.safetensors",
+   "type": "wan",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Text encoder (UMT5)"
+  }
+ },
+ "42": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "An elderly man speaks warmly to the camera with natural facial expressions and gentle head movement.",
+   "clip": [
+    "41",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Motion prompt"
+  }
+ },
+ "43": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "wan_2.1_vae.safetensors"
+  },
+  "_meta": {
+   "title": "VAE (Wan 2.1)"
+  }
+ },
+ "44": {
+  "class_type": "AudioEncoderLoader",
+  "inputs": {
+   "audio_encoder_name": "whisper_large_v3_encoder_fp16.safetensors"
+  },
+  "_meta": {
+   "title": "Audio encoder (Whisper)"
+  }
+ },
+ "45": {
+  "class_type": "LongCatAvatarAudioEncode",
+  "inputs": {
+   "audio_encoder": [
+    "44",
+    0
+   ],
+   "audio": [
+    "30",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Audio features"
+  }
+ },
+ "46": {
+  "class_type": "LongCatAvatarVideo",
+  "inputs": {
+   "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+   "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+   "seed": 42,
+   "width": 576,
+   "height": 768,
+   "max_segments": 0,
+   "sampler_name": "euler",
+   "mix_steps": 4,
+   "mix_alpha": 1.0,
+   "ref_img_index": 10,
+   "encoder": "auto",
+   "model": [
+    "40",
+    0
+   ],
+   "positive": [
+    "42",
+    0
+   ],
+   "vae": [
+    "43",
+    0
+   ],
+   "audio_features": [
+    "45",
+    0
+   ],
+   "audio": [
+    "30",
+    0
+   ],
+   "start_image": [
+    "18",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Santa video"
+  }
+ },
+ "47": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "46",
+    0
+   ],
+   "filename_prefix": "santa/video",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Final video"
+  }
+ }
+}

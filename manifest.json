@@ -1,0 +1,19 @@
+{
+  "tested_with": {"comfyui": "v0.47.3", "checked": "2026-12-09"},
+  "nodes": {
+    "ComfyUI-VoxCPM": {"repo": "https://github.com/wildminder/ComfyUI-VoxCPM.git", "commit": "dc7584e6d712e150b8f6fe8a2f8ea72694ad8242"},
+    "ComfyUI-LongCat-Avatar": {"repo": "https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar", "commit": "31fbd2209aeaa4c81534a23266f635832336d211"}
+  },
+  "models": {
+    "flux_unet":     {"dest": "diffusion_models/flux3-image-klein-int8-convrot.safetensors", "repo": "black-forest-labs/flux-3-image-klein-comfy", "file": "diffusion_models/flux3-image-klein-int8-convrot.safetensors", "gb": 5.8, "gated": true},
+    "flux_text":     {"dest": "text_encoders/qwen3vl_4b_int8_convrot.safetensors", "repo": "black-forest-labs/flux-3-image-klein-comfy", "file": "text_encoders/qwen3vl_4b_int8_convrot.safetensors", "gb": 4.9, "gated": true},
+    "flux_vae":      {"dest": "vae/flux2-vae.safetensors", "repo": "black-forest-labs/flux-3-image-klein-comfy", "file": "vae/flux2-vae.safetensors", "gb": 0.3, "gated": true},
+    "longcat_model": {"dest": "diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_w6a8.safetensors", "repo": "PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI", "file": "diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_w6a8.safetensors", "gb": 13.2},
+    "longcat_dmd":   {"dest": "loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors", "repo": "PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI", "file": "loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors", "gb": 1.7},
+    "longcat_opsd":  {"dest": "loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors", "repo": "PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI", "file": "loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors", "gb": 1.7},
+    "whisper":       {"dest": "audio_encoders/whisper_large_v3_encoder_fp16.safetensors", "repo": "PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI", "file": "audio_encoders/whisper_large_v3_encoder_fp16.safetensors", "gb": 1.3},
+    "umt5":          {"dest": "text_encoders/umt5_xxl_int8_convrot.safetensors", "repo": "Comfy-Org/LongCat-Video-Avatar", "file": "text_encoders/umt5_xxl_int8_convrot.safetensors", "gb": 5.7},
+    "wan_vae":       {"dest": "vae/wan_2.1_vae.safetensors", "repo": "Comfy-Org/Wan_2.1_ComfyUI_repackaged", "file": "split_files/vae/wan_2.1_vae.safetensors", "gb": 0.3}
+  },
+  "downloaded_by_node": [{"name": "VoxCPM2", "repo": "openbmb/VoxCPM2", "gb": 4.6}]
+}
