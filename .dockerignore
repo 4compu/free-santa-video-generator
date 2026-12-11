@@ -1,0 +1,11 @@
+.git
+.env
+models
+output
+docs
+tests
+tools
+*.mp4
+*.safetensors
+*.part
+__pycache__

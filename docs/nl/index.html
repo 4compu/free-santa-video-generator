@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gratis Kerstman-videogenerator — Persoonlijke video's met AI</title>
+<meta name="description" content="Gratis open-source ComfyUI-workflow: typ wat de Kerstman zegt, beschrijf zijn stem en uiterlijk en krijg een Kerstman-video met lipsynchronisatie. Draait lokaal, zonder betaalde AI-API.">
+<link rel="canonical" href="https://4compu.github.io/free-santa-video-generator/nl/">
+<link rel="alternate" hreflang="en" href="https://4compu.github.io/free-santa-video-generator/">
+<link rel="alternate" hreflang="fr" href="https://4compu.github.io/free-santa-video-generator/fr/">
+<link rel="alternate" hreflang="es" href="https://4compu.github.io/free-santa-video-generator/es/">
+<link rel="alternate" hreflang="de" href="https://4compu.github.io/free-santa-video-generator/de/">
+<link rel="alternate" hreflang="nl" href="https://4compu.github.io/free-santa-video-generator/nl/">
+<link rel="alternate" hreflang="x-default" href="https://4compu.github.io/free-santa-video-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gratis Kerstman-videogenerator">
+<meta property="og:description" content="Typ wat de Kerstman zegt, zijn stem en zijn uiterlijk. Krijg een video met lipsynchronisatie. Eén lokale ComfyUI-workflow, zonder betaalde API.">
+<meta property="og:url" content="https://4compu.github.io/free-santa-video-generator/nl/">
+<meta property="og:locale" content="nl">
+<meta property="og:image" content="https://4compu.github.io/free-santa-video-generator/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Een gegenereerd, fotorealistisch portret van de Kerstman naast de titel Free Santa Video Generator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Lokaal met ComfyUI gemaakte Kerstman-video", "description": "Een Kerstman-video van 7 seconden met lipsynchronisatie, uit drie teksten gemaakt met FLUX.3 Klein, VoxCPM2 en LongCat-Video-Avatar.", "inLanguage": "nl", "thumbnailUrl": "https://4compu.github.io/free-santa-video-generator/assets/santa-portrait.jpg", "contentUrl": "https://4compu.github.io/free-santa-video-generator/assets/languages/nl.mp4", "uploadDate": "2026-12-09", "duration": "PT7S"}
+</script>
+<style>
+:root{color-scheme:light dark;--red:#9b1c28}
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#222;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8e8;background:#161212}a{color:#ff9aa5}}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+h1{font-size:2rem;line-height:1.2;color:var(--red)}
+@media(prefers-color-scheme:dark){h1{color:#ff8a96}}
+video{width:100%;max-width:23rem;display:block;margin:1.5rem auto;border-radius:8px;background:#000}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #8884;padding:.4rem .6rem;text-align:left}
+code{background:#8882;padding:.1rem .3rem;border-radius:4px}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1rem;margin:1rem 0}
+.langs figure{margin:0}.langs video{margin:0 0 .4rem;max-width:none}.langs figcaption{font-size:.8rem;line-height:1.35}
+img.shot{width:100%;height:auto;border-radius:8px;border:1px solid #8884}
+nav.langnav{font-size:.9rem;margin:0 0 1rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="langnav" aria-label="Languages"><a hreflang="en" lang="en" href="../">English</a> · <a hreflang="fr" lang="fr" href="../fr/">Français</a> · <a hreflang="es" lang="es" href="../es/">Español</a> · <a hreflang="de" lang="de" href="../de/">Deutsch</a> · <strong lang="nl">Nederlands</strong></nav>
+<h1>Gratis Kerstman-videogenerator — Persoonlijke video's met AI</h1>
+<p>Typ wat de Kerstman zegt en beschrijf zijn stem en uiterlijk. Je krijgt een Kerstman-video met lipsynchronisatie. Eén lokale ComfyUI-workflow: geen betaalde API, geen abonnement.</p>
+
+<video controls preload="metadata" poster="../assets/santa-portrait.jpg" playsinline>
+  <source src="../assets/languages/nl.mp4" type="video/mp4">
+  Een gegenereerde Kerstman-video (7 seconden, Nederlands). <a href="../assets/languages/nl.mp4">Download</a>.
+</video>
+<p><small>Een echt resultaat van deze workflow (Nederlands, 7 s). Portret, stem en video zijn volledig uit tekst gegenereerd.</small></p>
+<blockquote lang="nl">Ho ho ho! Vrolijk kerstfeest, Emma! Je bent dit jaar heel lief geweest, en ik ben erg trots op je.</blockquote>
+
+<h2>Hoe het werkt</h2>
+<p>Drie tekstvelden en één Run-knop: <strong>wat de Kerstman zegt</strong> (in elke taal die het stemmodel ondersteunt), <strong>de stem van de Kerstman</strong> (in eenvoudig Engels, bijv. “a warm, deep, elderly man with a jolly voice”) en <strong>zijn uiterlijk</strong>. De workflow maakt het portret, de stem en de video met lipsynchronisatie, alles op je eigen NVIDIA-GPU.</p>
+<img class="shot" src="../assets/workflow.jpg" width="2000" height="1000" loading="lazy" alt="De workflow in de ComfyUI-editor: links drie tekstvelden, daarna van links naar rechts de groepen portret, stem en video">
+
+<h2>Downloaden</h2>
+<p>Workflow, installatie met één commando, modelgroottes, gemeten tijden, de 16 GB-test en wat nog niet is geverifieerd: <a href="https://github.com/4compu/free-santa-video-generator">github.com/4compu/free-santa-video-generator</a> (in het Engels). De projectcode is MIT; de modellen houden hun eigen licenties, en het portretmodel (FLUX.3 Klein) is niet vrij voor commercieel gebruik. Een video duurt op een kaart van RTX 3090-klasse enkele minuten tot enkele tientallen minuten en vraagt ongeveer 45 GB schijfruimte. AI-agents: zie <a href="../llms.txt">llms.txt</a>.</p>
+
+<h2>Geen GPU?</h2>
+<p><a href="https://www.videofromsantai.com/">VideoFromSantai</a>, onze eigen onlinedienst, maakt persoonlijke Kerstman-video's vanaf €4,99 voor een korte clip. Je schrijft het bericht, hoort de stem van de Kerstman gratis voordat je koopt, en de video wordt binnen minuten geleverd. Hij gebruikt andere modellen dan dit project.</p>
+
+<h2>Verwant</h2>
+<p>Meer lokale AI-workflows en tutorials: <a href="https://www.useflow.top/">useflow.top</a>.</p>
+</main>
+</body>
+</html>

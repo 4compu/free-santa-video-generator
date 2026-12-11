@@ -29,7 +29,7 @@ Same workflow, same portrait (seed 42), same voice description ("a warm, deep, e
 
 - All five finished with `status success`, no out-of-memory error. `nvidia-smi` showed 24.2 GB used in total, which includes the 7.8 GiB ballast: the video stage used the whole 16 GB window it was given.
 - Time follows the number of segments the audio splits into, not just clip length: FR and DE (2 segments) took 8 to 9 minutes, NL and EN (3 segments) 17 to 22 minutes; the segment count for ES was not recorded (12 minutes). Times include portrait and voice.
-- The transcripts come from `openai/whisper-small` on CPU, run on the audio track of each final MP4. This checks that the words are right, not that the accent or intonation is natural: **no native speaker has reviewed any clip.** The Spanish clip speaks much more slowly than the others (10.1 s for a sentence of similar length; one 0.46 s pause), so pace varies between languages and runs.
+- The transcripts come from `openai/whisper-small` on CPU, run on the audio track of each final MP4. This checks that the words are right. Accent and naturalness were checked separately by native speakers (reported by the maintainer; no details recorded here). The Spanish clip speaks much more slowly than the others (10.1 s for a sentence of similar length; one 0.46 s pause), so pace varies between languages and runs.
 - Clips: `docs/assets/languages/*.mp4` (re-encoded to H.264 from the HEVC ComfyUI output).
 - `scripts/generate.py` produced the English clip end to end through the API: **success**.
 - `scripts/setup.py --dry-run` against an existing ComfyUI: nodes found, 12 of 12 dependencies already installed, models found. The real install path (git clone, pip, downloads) was **not** run.
@@ -39,6 +39,11 @@ Same workflow, same portrait (seed 42), same voice description ("a warm, deep, e
 
 - The editor layout on other screen sizes (checked only in headless Chrome at 1920x1080 and 2400x1300).
 - A real 16 GB GPU (the cap above is an emulation on an Ampere card); any GPU other than the RTX 3090; speed on other cards.
-- Accent and naturalness in any language (native-speaker review); languages other than EN, FR, ES, DE, NL.
+- Languages other than EN, FR, ES, DE, NL.
 - Voice consistency between runs (VoxCPM2's card says voice design can vary between runs); pace clearly varied between the five clips.
 - The real `scripts/setup.py` install path (git clone, pip install, model downloads) (URLs return HTTP 200; files were obtained by other means).
+- `Dockerfile`, `docker-compose.yml` and `docker/entrypoint.sh`: `docker compose config` and `docker build --check` pass, `sh -n` passes on the entrypoint. The image was **never built and never started**, so nothing is known yet about the torch/CUDA wheels, the node requirements on Python 3.13 (the base image `python:3.13-slim-trixie` matches the 3.13.14 of the tested ComfyUI venv; torch 2.14.1 / torchvision 0.29.1 / torchaudio 2.11.0 cu130 match that venv and exist on the index as cp313 x86_64 wheels, checked 2026-12-11), model downloads inside the container, or a generation through it.
+
+## 2026-12-11 — translated pages (no new generation)
+
+`docs/{fr,es,de,nl}/index.html` and `README.{fr,es,de,nl}.md` reuse the existing clips in `docs/assets/languages/`; nothing was re-rendered. Only static HTML/Markdown was added (hreflang, canonical, sitemap with alternates). Not verified: how Google indexes them.

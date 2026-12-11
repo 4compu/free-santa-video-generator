@@ -1,0 +1,35 @@
+# docker compose up --build
+# Open http://127.0.0.1:8188 (workflow: free-santa-generator) or run: python scripts/generate.py --says "..."
+# Needs an NVIDIA GPU, the NVIDIA Container Toolkit, and about 45 GB of disk for ./models.
+# First start downloads the models. FLUX.3 Klein is gated: export HF_TOKEN=<read token> before `up`.
+services:
+  comfyui:
+    build:
+      context: .
+      args:
+        UID: ${UID:-1000}
+        GID: ${GID:-1000}
+    image: free-santa-video-generator
+    ports:
+      - "127.0.0.1:${COMFY_PORT:-8188}:8188"   # ComfyUI has no login: keep it on this machine
+    environment:
+      HF_TOKEN:                                # passed through from your shell, never stored in the image
+      SKIP_MODEL_DOWNLOAD: ${SKIP_MODEL_DOWNLOAD:-0}
+      COMFY_ARGS: ${COMFY_ARGS:-}
+    volumes:
+      - ${MODELS_DIR:-./models}:/opt/ComfyUI/models
+      - ${OUTPUT_DIR:-./output}:/opt/ComfyUI/output
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8188/system_stats', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 15m   # the first start downloads the models
+    restart: "no"

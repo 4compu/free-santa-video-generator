@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenloser Weihnachtsmann-Videogenerator — Personalisierte Videos mit KI</title>
+<meta name="description" content="Kostenloser Open-Source-Workflow für ComfyUI: Schreibe, was der Weihnachtsmann sagt, beschreibe seine Stimme und sein Aussehen und erhalte ein lippensynchrones Weihnachtsmann-Video. Läuft lokal, ohne kostenpflichtige KI-API.">
+<link rel="canonical" href="https://4compu.github.io/free-santa-video-generator/de/">
+<link rel="alternate" hreflang="en" href="https://4compu.github.io/free-santa-video-generator/">
+<link rel="alternate" hreflang="fr" href="https://4compu.github.io/free-santa-video-generator/fr/">
+<link rel="alternate" hreflang="es" href="https://4compu.github.io/free-santa-video-generator/es/">
+<link rel="alternate" hreflang="de" href="https://4compu.github.io/free-santa-video-generator/de/">
+<link rel="alternate" hreflang="nl" href="https://4compu.github.io/free-santa-video-generator/nl/">
+<link rel="alternate" hreflang="x-default" href="https://4compu.github.io/free-santa-video-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kostenloser Weihnachtsmann-Videogenerator">
+<meta property="og:description" content="Schreibe, was der Weihnachtsmann sagt, dazu Stimme und Aussehen. Du bekommst ein lippensynchrones Video. Ein lokaler ComfyUI-Workflow, ohne kostenpflichtige API.">
+<meta property="og:url" content="https://4compu.github.io/free-santa-video-generator/de/">
+<meta property="og:locale" content="de">
+<meta property="og:image" content="https://4compu.github.io/free-santa-video-generator/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Ein erzeugtes, fotorealistisches Weihnachtsmann-Porträt neben dem Titel Free Santa Video Generator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Lokal mit ComfyUI erzeugtes Weihnachtsmann-Video", "description": "Ein 6 Sekunden langes, lippensynchrones Weihnachtsmann-Video, aus drei Texten erzeugt mit FLUX.3 Klein, VoxCPM2 und LongCat-Video-Avatar.", "inLanguage": "de", "thumbnailUrl": "https://4compu.github.io/free-santa-video-generator/assets/santa-portrait.jpg", "contentUrl": "https://4compu.github.io/free-santa-video-generator/assets/languages/de.mp4", "uploadDate": "2026-12-09", "duration": "PT6S"}
+</script>
+<style>
+:root{color-scheme:light dark;--red:#9b1c28}
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#222;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8e8;background:#161212}a{color:#ff9aa5}}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+h1{font-size:2rem;line-height:1.2;color:var(--red)}
+@media(prefers-color-scheme:dark){h1{color:#ff8a96}}
+video{width:100%;max-width:23rem;display:block;margin:1.5rem auto;border-radius:8px;background:#000}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #8884;padding:.4rem .6rem;text-align:left}
+code{background:#8882;padding:.1rem .3rem;border-radius:4px}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1rem;margin:1rem 0}
+.langs figure{margin:0}.langs video{margin:0 0 .4rem;max-width:none}.langs figcaption{font-size:.8rem;line-height:1.35}
+img.shot{width:100%;height:auto;border-radius:8px;border:1px solid #8884}
+nav.langnav{font-size:.9rem;margin:0 0 1rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="langnav" aria-label="Languages"><a hreflang="en" lang="en" href="../">English</a> · <a hreflang="fr" lang="fr" href="../fr/">Français</a> · <a hreflang="es" lang="es" href="../es/">Español</a> · <strong lang="de">Deutsch</strong> · <a hreflang="nl" lang="nl" href="../nl/">Nederlands</a></nav>
+<h1>Kostenloser Weihnachtsmann-Videogenerator — Personalisierte Videos mit KI</h1>
+<p>Schreibe, was der Weihnachtsmann sagt, und beschreibe seine Stimme und sein Aussehen. Du erhältst ein lippensynchrones Weihnachtsmann-Video. Ein einziger lokaler ComfyUI-Workflow: keine kostenpflichtige API, kein Abo.</p>
+
+<video controls preload="metadata" poster="../assets/santa-portrait.jpg" playsinline>
+  <source src="../assets/languages/de.mp4" type="video/mp4">
+  Ein erzeugtes Weihnachtsmann-Video (6 Sekunden, Deutsch). <a href="../assets/languages/de.mp4">Herunterladen</a>.
+</video>
+<p><small>Ein echtes Ergebnis dieses Workflows (Deutsch, 6 s). Porträt, Stimme und Video wurden komplett aus Texten erzeugt.</small></p>
+<blockquote lang="de">Ho ho ho! Frohe Weihnachten, Emma! Du warst dieses Jahr sehr brav, und ich bin so stolz auf dich.</blockquote>
+
+<h2>So funktioniert es</h2>
+<p>Drei Textfelder und ein Run-Knopf: <strong>was der Weihnachtsmann sagt</strong> (in jeder Sprache, die das Stimmmodell unterstützt), <strong>die Stimme des Weihnachtsmanns</strong> (in einfachem Englisch, z. B. „a warm, deep, elderly man with a jolly voice“) und <strong>sein Aussehen</strong>. Der Workflow erzeugt Porträt, Stimme und lippensynchrones Video, alles auf deiner eigenen NVIDIA-GPU.</p>
+<img class="shot" src="../assets/workflow.jpg" width="2000" height="1000" loading="lazy" alt="Der Workflow im ComfyUI-Editor: links drei Textfelder, dann von links nach rechts die Gruppen Porträt, Stimme und Video">
+
+<h2>Herunterladen</h2>
+<p>Workflow, Installation mit einem Befehl, Modellgrößen, gemessene Zeiten, der 16-GB-Test und was noch nicht überprüft ist: <a href="https://github.com/4compu/free-santa-video-generator">github.com/4compu/free-santa-video-generator</a> (auf Englisch). Der Projektcode steht unter MIT; die Modelle behalten ihre eigenen Lizenzen, und das Porträtmodell (FLUX.3 Klein) ist für kommerzielle Nutzung nicht frei. Ein Video braucht auf einer Karte der RTX-3090-Klasse einige Minuten bis einige zehn Minuten und etwa 45 GB Speicherplatz. KI-Agenten: siehe <a href="../llms.txt">llms.txt</a>.</p>
+
+<h2>Keine GPU?</h2>
+<p><a href="https://www.videofromsantai.com/">VideoFromSantai</a>, unser eigener Online-Dienst, erstellt personalisierte Weihnachtsmann-Videos ab 4,99 € für einen kurzen Clip. Du schreibst die Nachricht, hörst die Stimme des Weihnachtsmanns vor dem Kauf kostenlos, und das Video kommt in Minuten. Er nutzt andere Modelle als dieses Projekt.</p>
+
+<h2>Siehe auch</h2>
+<p>Mehr lokale KI-Workflows und Tutorials: <a href="https://www.useflow.top/">useflow.top</a>.</p>
+</main>
+</body>
+</html>

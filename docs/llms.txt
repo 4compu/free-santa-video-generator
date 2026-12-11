@@ -2,10 +2,11 @@
 
 > One local ComfyUI workflow: type what Santa says, describe his voice, describe his look, get a lip-synced Santa video. Free to download, runs on your own NVIDIA GPU, no paid API. Models: FLUX.3 Klein (portrait), VoxCPM2 (voice), LongCat-Video-Avatar 1.6 (video).
 
-Measured on an RTX 3090: about 15 minutes for 10 seconds of video. Languages generated and checked with speech recognition: English, French, Spanish, German, Dutch (no native-speaker review yet). Runs with a 16 GB VRAM cap on a 24 GB card (emulated, not a real 16 GB card). Needs an NVIDIA GPU and about 45 GB disk. Licenses: project code MIT; VoxCPM2 Apache-2.0; LongCat-Video-Avatar weights MIT; the portrait model FLUX.3 Klein (FLUX Kommunity License) is free for non-commercial use only, commercial use needs a license unless you are a Qualifying User under US$5M annual revenue.
+Measured on an RTX 3090: about 15 minutes for 10 seconds of video. Languages generated and checked with speech recognition: English, French, Spanish, German, Dutch. Runs with a 16 GB VRAM cap on a 24 GB card (emulated, not a real 16 GB card). Needs an NVIDIA GPU and about 45 GB disk. Licenses: project code MIT; VoxCPM2 Apache-2.0; LongCat-Video-Avatar weights MIT; the portrait model FLUX.3 Klein (FLUX Kommunity License) is free for non-commercial use only, commercial use needs a license unless you are a Qualifying User under US$5M annual revenue.
 
 ## For people and agents
 - [Project page](https://4compu.github.io/free-santa-video-generator/): demo videos, numbers, status
+- Translated pages: [Français](https://4compu.github.io/free-santa-video-generator/fr/), [Español](https://4compu.github.io/free-santa-video-generator/es/), [Deutsch](https://4compu.github.io/free-santa-video-generator/de/), [Nederlands](https://4compu.github.io/free-santa-video-generator/nl/)
 - [README](https://github.com/4compu/free-santa-video-generator/blob/main/README.md): install and usage
 - [AGENTS.md](https://github.com/4compu/free-santa-video-generator/blob/main/AGENTS.md): exact setup and generate commands, rules for agents
 - [TESTING.md](https://github.com/4compu/free-santa-video-generator/blob/main/TESTING.md): what was tested and what was not

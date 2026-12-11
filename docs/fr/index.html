@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur de vidéo du Père Noël gratuit — Vidéos personnalisées avec l'IA</title>
+<meta name="description" content="Workflow ComfyUI gratuit et open source : écrivez ce que dit le Père Noël, décrivez sa voix et son look, obtenez une vidéo du Père Noël avec synchronisation labiale. Tourne en local, sans API payante.">
+<link rel="canonical" href="https://4compu.github.io/free-santa-video-generator/fr/">
+<link rel="alternate" hreflang="en" href="https://4compu.github.io/free-santa-video-generator/">
+<link rel="alternate" hreflang="fr" href="https://4compu.github.io/free-santa-video-generator/fr/">
+<link rel="alternate" hreflang="es" href="https://4compu.github.io/free-santa-video-generator/es/">
+<link rel="alternate" hreflang="de" href="https://4compu.github.io/free-santa-video-generator/de/">
+<link rel="alternate" hreflang="nl" href="https://4compu.github.io/free-santa-video-generator/nl/">
+<link rel="alternate" hreflang="x-default" href="https://4compu.github.io/free-santa-video-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Générateur de vidéo du Père Noël gratuit">
+<meta property="og:description" content="Écrivez ce que dit le Père Noël, sa voix et son look. Obtenez une vidéo synchronisée sur les lèvres. Un seul workflow ComfyUI local, sans API payante.">
+<meta property="og:url" content="https://4compu.github.io/free-santa-video-generator/fr/">
+<meta property="og:locale" content="fr">
+<meta property="og:image" content="https://4compu.github.io/free-santa-video-generator/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Un portrait photoréaliste du Père Noël généré, à côté du titre Free Santa Video Generator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Vidéo du Père Noël générée en local avec ComfyUI", "description": "Une vidéo du Père Noël de 6 secondes avec synchronisation labiale, créée à partir de trois textes avec FLUX.3 Klein, VoxCPM2 et LongCat-Video-Avatar.", "inLanguage": "fr", "thumbnailUrl": "https://4compu.github.io/free-santa-video-generator/assets/santa-portrait.jpg", "contentUrl": "https://4compu.github.io/free-santa-video-generator/assets/languages/fr.mp4", "uploadDate": "2026-12-09", "duration": "PT6S"}
+</script>
+<style>
+:root{color-scheme:light dark;--red:#9b1c28}
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#222;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8e8;background:#161212}a{color:#ff9aa5}}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+h1{font-size:2rem;line-height:1.2;color:var(--red)}
+@media(prefers-color-scheme:dark){h1{color:#ff8a96}}
+video{width:100%;max-width:23rem;display:block;margin:1.5rem auto;border-radius:8px;background:#000}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #8884;padding:.4rem .6rem;text-align:left}
+code{background:#8882;padding:.1rem .3rem;border-radius:4px}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1rem;margin:1rem 0}
+.langs figure{margin:0}.langs video{margin:0 0 .4rem;max-width:none}.langs figcaption{font-size:.8rem;line-height:1.35}
+img.shot{width:100%;height:auto;border-radius:8px;border:1px solid #8884}
+nav.langnav{font-size:.9rem;margin:0 0 1rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="langnav" aria-label="Languages"><a hreflang="en" lang="en" href="../">English</a> · <strong lang="fr">Français</strong> · <a hreflang="es" lang="es" href="../es/">Español</a> · <a hreflang="de" lang="de" href="../de/">Deutsch</a> · <a hreflang="nl" lang="nl" href="../nl/">Nederlands</a></nav>
+<h1>Générateur de vidéo du Père Noël gratuit — Vidéos personnalisées avec l'IA</h1>
+<p>Écrivez ce que dit le Père Noël, décrivez sa voix et son apparence. Vous obtenez une vidéo du Père Noël avec synchronisation labiale. Un seul workflow ComfyUI local : pas d'API payante, pas d'abonnement.</p>
+
+<video controls preload="metadata" poster="../assets/santa-portrait.jpg" playsinline>
+  <source src="../assets/languages/fr.mp4" type="video/mp4">
+  Une vidéo du Père Noël générée (6 secondes, français). <a href="../assets/languages/fr.mp4">Télécharger</a>.
+</video>
+<p><small>Un résultat réel de ce workflow (français, 6 s). Le portrait, la voix et la vidéo sont entièrement générés à partir de textes.</small></p>
+<blockquote lang="fr">Ho ho ho ! Joyeux Noël, Emma ! Tu as été très gentille cette année, et je suis très fier de toi.</blockquote>
+
+<h2>Comment ça marche</h2>
+<p>Trois champs de texte et un bouton Run : <strong>ce que dit le Père Noël</strong> (dans toute langue prise en charge par le modèle de voix), <strong>la voix du Père Noël</strong> (en anglais simple, par ex. « a warm, deep, elderly man with a jolly voice ») et <strong>son apparence</strong>. Le workflow crée le portrait, la voix et la vidéo avec synchronisation labiale, sur votre propre GPU NVIDIA.</p>
+<img class="shot" src="../assets/workflow.jpg" width="2000" height="1000" loading="lazy" alt="Le workflow dans l'éditeur ComfyUI : trois champs de texte à gauche, puis les groupes portrait, voix et vidéo de gauche à droite">
+
+<h2>Le télécharger</h2>
+<p>Workflow, installation en une commande, taille des modèles, temps mesurés, test 16 Go et ce qui n'est pas encore vérifié : <a href="https://github.com/4compu/free-santa-video-generator">github.com/4compu/free-santa-video-generator</a> (en anglais). Code du projet sous licence MIT ; les modèles gardent leurs propres licences, et le modèle de portrait (FLUX.3 Klein) n'est pas libre pour un usage commercial. Une vidéo prend de quelques minutes à plusieurs dizaines de minutes sur une carte de classe RTX 3090, et environ 45 Go d'espace disque. Agents IA : voir <a href="../llms.txt">llms.txt</a>.</p>
+
+<h2>Pas de GPU ?</h2>
+<p><a href="https://www.videofromsantai.com/">VideoFromSantai</a>, notre propre service en ligne, crée des vidéos personnalisées du Père Noël, à partir de 4,99 € pour un clip court. Vous écrivez le message, écoutez gratuitement la voix du Père Noël avant d'acheter, et la vidéo est livrée en quelques minutes. Il utilise d'autres modèles que ce projet.</p>
+
+<h2>À voir aussi</h2>
+<p>Plus de workflows IA locaux et de tutoriels : <a href="https://www.useflow.top/">useflow.top</a>.</p>
+</main>
+</body>
+</html>

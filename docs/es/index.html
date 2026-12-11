@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generador gratuito de vídeos de Papá Noel — Vídeos personalizados con IA</title>
+<meta name="description" content="Workflow de ComfyUI gratuito y de código abierto: escribe lo que dice Papá Noel, describe su voz y su aspecto y obtén un vídeo de Papá Noel con sincronización labial. Funciona en local, sin API de pago.">
+<link rel="canonical" href="https://4compu.github.io/free-santa-video-generator/es/">
+<link rel="alternate" hreflang="en" href="https://4compu.github.io/free-santa-video-generator/">
+<link rel="alternate" hreflang="fr" href="https://4compu.github.io/free-santa-video-generator/fr/">
+<link rel="alternate" hreflang="es" href="https://4compu.github.io/free-santa-video-generator/es/">
+<link rel="alternate" hreflang="de" href="https://4compu.github.io/free-santa-video-generator/de/">
+<link rel="alternate" hreflang="nl" href="https://4compu.github.io/free-santa-video-generator/nl/">
+<link rel="alternate" hreflang="x-default" href="https://4compu.github.io/free-santa-video-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Generador gratuito de vídeos de Papá Noel">
+<meta property="og:description" content="Escribe lo que dice Papá Noel, su voz y su aspecto. Obtén un vídeo con sincronización labial. Un workflow local de ComfyUI, sin API de pago.">
+<meta property="og:url" content="https://4compu.github.io/free-santa-video-generator/es/">
+<meta property="og:locale" content="es">
+<meta property="og:image" content="https://4compu.github.io/free-santa-video-generator/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Un retrato fotorrealista de Papá Noel generado, junto al título Free Santa Video Generator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Vídeo de Papá Noel generado en local con ComfyUI", "description": "Un vídeo de Papá Noel de 10 segundos con sincronización labial, creado a partir de tres textos con FLUX.3 Klein, VoxCPM2 y LongCat-Video-Avatar.", "inLanguage": "es", "thumbnailUrl": "https://4compu.github.io/free-santa-video-generator/assets/santa-portrait.jpg", "contentUrl": "https://4compu.github.io/free-santa-video-generator/assets/languages/es.mp4", "uploadDate": "2026-12-09", "duration": "PT10S"}
+</script>
+<style>
+:root{color-scheme:light dark;--red:#9b1c28}
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#222;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8e8;background:#161212}a{color:#ff9aa5}}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+h1{font-size:2rem;line-height:1.2;color:var(--red)}
+@media(prefers-color-scheme:dark){h1{color:#ff8a96}}
+video{width:100%;max-width:23rem;display:block;margin:1.5rem auto;border-radius:8px;background:#000}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #8884;padding:.4rem .6rem;text-align:left}
+code{background:#8882;padding:.1rem .3rem;border-radius:4px}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1rem;margin:1rem 0}
+.langs figure{margin:0}.langs video{margin:0 0 .4rem;max-width:none}.langs figcaption{font-size:.8rem;line-height:1.35}
+img.shot{width:100%;height:auto;border-radius:8px;border:1px solid #8884}
+nav.langnav{font-size:.9rem;margin:0 0 1rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="langnav" aria-label="Languages"><a hreflang="en" lang="en" href="../">English</a> · <a hreflang="fr" lang="fr" href="../fr/">Français</a> · <strong lang="es">Español</strong> · <a hreflang="de" lang="de" href="../de/">Deutsch</a> · <a hreflang="nl" lang="nl" href="../nl/">Nederlands</a></nav>
+<h1>Generador gratuito de vídeos de Papá Noel — Vídeos personalizados con IA</h1>
+<p>Escribe lo que dice Papá Noel, describe su voz y su aspecto. Obtienes un vídeo de Papá Noel con sincronización labial. Un único workflow local de ComfyUI: sin API de pago ni suscripción.</p>
+
+<video controls preload="metadata" poster="../assets/santa-portrait.jpg" playsinline>
+  <source src="../assets/languages/es.mp4" type="video/mp4">
+  Un vídeo de Papá Noel generado (10 segundos, español). <a href="../assets/languages/es.mp4">Descárgalo</a>.
+</video>
+<p><small>Un resultado real de este workflow (español, 10 s). El retrato, la voz y el vídeo se generan a partir de textos.</small></p>
+<blockquote lang="es">¡Jo, jo, jo! ¡Feliz Navidad, Emma! Has sido muy buena este año, y estoy muy orgulloso de ti.</blockquote>
+
+<h2>Cómo funciona</h2>
+<p>Tres cuadros de texto y un botón Run: <strong>lo que dice Papá Noel</strong> (en cualquier idioma que admita el modelo de voz), <strong>la voz de Papá Noel</strong> (en inglés sencillo, p. ej. «a warm, deep, elderly man with a jolly voice») y <strong>su aspecto</strong>. El workflow crea el retrato, la voz y el vídeo con sincronización labial, todo en tu propia GPU NVIDIA.</p>
+<img class="shot" src="../assets/workflow.jpg" width="2000" height="1000" loading="lazy" alt="El workflow en el editor de ComfyUI: tres cuadros de texto a la izquierda y, de izquierda a derecha, los grupos de retrato, voz y vídeo">
+
+<h2>Consíguelo</h2>
+<p>Workflow, instalación con un comando, tamaño de los modelos, tiempos medidos, la prueba de 16 GB y lo que aún no está verificado: <a href="https://github.com/4compu/free-santa-video-generator">github.com/4compu/free-santa-video-generator</a> (en inglés). El código del proyecto es MIT; los modelos mantienen sus propias licencias, y el modelo de retrato (FLUX.3 Klein) no es libre para uso comercial. Un vídeo tarda de unos minutos a decenas de minutos en una tarjeta de clase RTX 3090, y ocupa unos 45 GB de disco. Agentes de IA: consulta <a href="../llms.txt">llms.txt</a>.</p>
+
+<h2>¿Sin GPU?</h2>
+<p><a href="https://www.videofromsantai.com/">VideoFromSantai</a>, nuestro propio servicio en línea, crea vídeos personalizados de Papá Noel desde 4,99 € por un clip corto. Escribes el mensaje, escuchas gratis la voz de Papá Noel antes de comprar y el vídeo se entrega en minutos. Usa otros modelos distintos a los de este proyecto.</p>
+
+<h2>Relacionado</h2>
+<p>Más workflows de IA local y tutoriales: <a href="https://www.useflow.top/">useflow.top</a>.</p>
+</main>
+</body>
+</html>

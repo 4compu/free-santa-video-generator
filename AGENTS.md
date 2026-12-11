@@ -32,9 +32,10 @@ Expect about 90 s of compute per second of video on an RTX 3090 (see README for 
 | `workflows/santa-generator.api.json` | Same graph in API format, used by `scripts/generate.py` (node ids 1, 2, 3 are the prompts) |
 | `tools/build-workflow.py` | Dev tool: generates both JSON files from one definition (model names from `manifest.json`). Needs a running ComfyUI with the nodes, Node 22+ and Chrome. Change the graph here, not in the JSON |
 | `tools/screenshot-workflow.mjs` | Dev tool: real editor screenshot of the workflow (`node tools/screenshot-workflow.mjs workflows/santa-generator.json out.png`) |
+| `Dockerfile`, `docker-compose.yml`, `docker/entrypoint.sh` | Optional container path (`docker compose up --build`). Reads versions from `manifest.json`; models live in the mounted `./models`, `HF_TOKEN` is passed at run time. Untested beyond lint, see `TESTING.md` |
 | `manifest.json` | The single list of model files (source, size, gated), tested node commits and the tested ComfyUI version. `setup.py`, the workflow builder and the tests all read it |
 | `scripts/setup.py` | `--check` hardware report, or the full install into an existing ComfyUI |
-| `docs/` | GitHub Pages site (static HTML, no build step) |
+| `docs/` | GitHub Pages site (static HTML, no build step). English at `docs/index.html`, translations in `docs/{fr,es,de,nl}/` plus `README.<lang>.md`: keep them in step with the English text and `docs/sitemap.xml` |
 | README videos | Hosted by GitHub, not in git: uploaded with `gh issue comment 1 --attach <file.mp4>` (gh 2.99 or newer) and the returned URL pasted on its own line. Originals: `docs/assets/languages/` and `docs/assets/santa-demo-en.mp4` |
 | `TESTING.md` | What has actually been run. Update it with every new claim |
 

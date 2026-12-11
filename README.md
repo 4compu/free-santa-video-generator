@@ -1,3 +1,5 @@
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Nederlands](README.nl.md)
+
 # Free Santa Video Generator — Create Personalized Santa Videos with AI
 
 Type what Santa says, describe his voice, describe how he looks. Get a lip-synced Santa video. One local ComfyUI workflow: no paid API, no subscription.
@@ -55,7 +57,7 @@ https://github.com/user-attachments/assets/d94c236c-6683-4737-8547-fba74129e9a5
 
 </details>
 
-A speech-recognition check (Whisper small) matched the spoken words; no native speaker has reviewed accent or naturalness yet, so feedback is welcome. The original files are in [docs/assets/languages](docs/assets/languages).
+A speech-recognition check (Whisper small) matched the spoken words. The original files are in [docs/assets/languages](docs/assets/languages).
 
 ## How it works
 
@@ -85,6 +87,15 @@ python scripts/setup.py --comfyui /path/to/ComfyUI     # nodes, models, workflow
 ```
 
 You need [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (tested with v0.47.3), an NVIDIA GPU and about 45 GB of free disk. `python scripts/setup.py --check` reports what your machine has. Model files, sources and the tested node commits are listed in [manifest.json](manifest.json). FLUX.3 Klein is gated: accept the license at [black-forest-labs/flux-3-image-klein-comfy](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) and set `HF_TOKEN` to a read token. Restart ComfyUI, open **free-santa-generator**, edit the three prompts, press Run. (The install path of `setup.py` itself has only been dry-run so far.)
+
+**With Docker instead** (no ComfyUI install, needs the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)):
+
+```bash
+export HF_TOKEN=<read token>     # FLUX.3 Klein is gated, see above
+docker compose up --build        # first start downloads about 40 GB into ./models
+```
+
+Then open http://127.0.0.1:8188 (the port is bound to your machine only) or use `scripts/generate.py` as below; videos also land in `./output`. Set `MODELS_DIR` to reuse a models folder you already have. **The Docker setup has not been built or run yet** ([TESTING.md](TESTING.md)): treat it as a draft until that line is gone.
 
 Without the editor: `python scripts/generate.py --says "…" --voice "…" --look "…" --out santa.mp4`. This is also how an AI agent can drive it: see [AGENTS.md](AGENTS.md).
 
